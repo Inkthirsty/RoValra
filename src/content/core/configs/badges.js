@@ -114,6 +114,16 @@ export const BADGE_CONFIG = {
         themeColorIcon: true,
         size: '22px',
     },
+    community_safety_council: {
+        type: 'header',
+        userIds: [],
+        iconAssetName: 'communitySafetyCouncilIcon',
+        tooltip: 'Roblox Community Safety Council',
+        shiny: false,
+        sparkles: false,
+        themeColorIcon: true,
+        size: '22px',
+    },
     creator_events: {
         type: 'header',
         userIds: [],
