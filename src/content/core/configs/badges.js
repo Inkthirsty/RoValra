@@ -148,6 +148,17 @@ export const BADGE_CONFIG = {
         sparkles: false,
         size: '22px',
     },
+    rrp_panelist: {
+        type: 'header',
+        userIds: [],
+        builderIcon: 'clipboard-pencil',
+        builderIconFilled: true,
+        themeColorIcon: true,
+        tooltip: 'Roblox Research Panelist',
+        shiny: false,
+        sparkles: false,
+        size: '22px',
+    },
     translator: {
         type: 'header',
         userIds: TRANSLATOR_USER_IDS,

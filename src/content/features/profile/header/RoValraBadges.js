@@ -23,6 +23,8 @@ const QA_TESTER_GROUP_ID = 3055661;
 const QA_TESTER_BADGE_NAME = 'qa_tester';
 const COMMUNITY_SAFETY_COUNCIL_GROUP_ID = 309577991;
 const COMMUNITY_SAFETY_COUNCIL_BADGE_NAME = 'community_safety_council';
+const RRP_GROUP_ID = 34911081;
+const RRP_BADGE_NAME = 'rrp_panelist';
 const DONATOR_BADGE_KEYS = [
     'donator_1',
     'donator_2',
@@ -103,6 +105,10 @@ function isCommunitySafetyCouncilGroupMember(item) {
 
 function isCreatorEventsGroupMember(item) {
     return item?.group?.id === CREATOR_EVENTS_GROUP_ID;
+}
+
+function isRrpGroupMember(item) {
+    return item?.group?.id === RRP_GROUP_ID;
 }
 
 function isQaTesterGroupMember(item) {
@@ -635,6 +641,9 @@ export function init() {
                 }
                 if (groups.some(isCreatorEventsGroupMember)) {
                     runtimeBadges.push(CREATOR_EVENTS_BADGE_NAME);
+                }
+                if (groups.some(isRrpGroupMember)) {
+                    runtimeBadges.push(RRP_BADGE_NAME);
                 }
                 if (groups.some(isQaTesterGroupMember)) {
                     runtimeBadges.push(QA_TESTER_BADGE_NAME);
